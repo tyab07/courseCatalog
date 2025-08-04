@@ -1,0 +1,17 @@
+.App {
+  background: linear-gradient(135deg, #2a1a3f 0%, #4b2e59 100%); /* Gradient for modern look */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh; /* Ensure full viewport height */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+}

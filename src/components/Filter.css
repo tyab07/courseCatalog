@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap');
+
+.filter {
+  width: 80%; /* Slightly wider for balance */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 15px; /* Consistent spacing between buttons */
+  padding: 1rem 0;
+  margin: 0 auto 20px;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.f1 {
+  background-color: #3a2a4a; /* Lighter shade for buttons */
+  color: #f5f5f5;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px; /* Rounded corners */
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.f1:hover {
+  transform: scale(1.05); /* Slightly smaller scale than before */
+  background-color: #4b3a5b; /* Hover color */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.f1:focus {
+  outline: 2px solid #6a4b8a; /* Accessible focus state */
+  outline-offset: 2px;
+}
+
+.f1:active {
+  transform: scale(0.95); /* Subtle press effect */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .filter {
+    width: 90%;
+    gap: 10px;
+  }
+
+  .f1 {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+}

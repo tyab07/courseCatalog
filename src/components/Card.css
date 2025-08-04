@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap');
+
+.card {
+  border: none; /* Remove border for modern look */
+  width: 100%; /* Full width within grid */
+  min-height: 400px; /* Consistent height */
+  background-color: #2a1a3f; /* Slightly lighter card background */
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Subtle shadow */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Prevent content overflow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.image {
+  width: 100%;
+  height: 200px; /* Fixed height for consistency */
+  position: relative;
+  overflow: hidden;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.heading {
+  color: #f5f5f5;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 10px 15px;
+  margin: 0;
+}
+
+.description {
+  color: #e0e0e0; /* Slightly lighter for readability */
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.9rem;
+  padding: 15px;
+  flex-grow: 1; /* Allow description to take remaining space */
+  overflow-y: auto;
+  scrollbar-width: none; /* Hide scrollbar */
+  border: none; /* Remove border */
+}
+
+.description::-webkit-scrollbar {
+  display: none; /* Hide scrollbar for WebKit browsers */
+}
+
+.likeButton {
+  position: absolute;
+  bottom: 10px;
+  right: 10px; /* Moved to right for better alignment */
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.likeButton:hover {
+  background-color: #ffffff;
+}
+
+.likeButton:focus {
+  outline: 2px solid #6a4b8a;
+  outline-offset: 2px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card {
+    min-height: 350px;
+  }
+
+  .image {
+    height: 150px;
+  }
+
+  .heading {
+    font-size: 1.1rem;
+    padding: 8px 12px;
+  }
+
+  .description {
+    font-size: 0.85rem;
+    padding: 12px;
+  }
+}
